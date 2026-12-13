@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="name">
+  <title id="name">Abdelwadoud Mabrouk — Full-Stack Software Engineer</title>
+  <defs>
+    <linearGradient id="navy" x2="1" y2=".35">
+      <stop stop-color="#08172f"/><stop offset="1" stop-color="#102c57"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#2276f1" stop-opacity=".5"/><stop offset="1" stop-color="#1b5494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".95" y2=".55">
+      <stop stop-color="#69c8ff"/><stop offset=".52" stop-color="#367dfa"/><stop offset="1" stop-color="#2450af"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#8bddff"/><stop offset=".51" stop-color="#80baff"/><stop offset="1" stop-color="#4086ff"/>
+    </linearGradient>
+    <linearGradient id="fading">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".32" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect x="704" width="496" height="304" fill="url(#fading)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="304" rx="26"/></clipPath>
+    <pattern id="grid" width="64" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 64 36M64 0 0 36" stroke="#77baff" stroke-width=".75" opacity=".19"/>
+      <circle cx="32" cy="18" r="1.3" fill="#79bdff" opacity=".42"/>
+    </pattern>
+    <path id="layer" d="M-111-6-10-62Q0-68 10-62L111-6Q121 0 111 6L10 62Q0 68-10 62L-111 6Q-121 0-111-6Z"/>
+    <g id="node" stroke="#80c6ff">
+      <circle r="8" fill="#2251a3" opacity=".55"/>
+      <circle r="3" fill="#d2f4ff"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="304" fill="url(#navy)"/>
+    <ellipse cx="955" cy="150" rx="373" ry="290" fill="url(#light)"/>
+    <g mask="url(#fade)">
+      <rect x="540" width="660" height="304" fill="url(#grid)"/>
+      <g fill="none" stroke="#5098ed" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M554 0 768 120H826L937 182M553 300 768 180H846L930 133M890 311 1013 242H1092L1220 170"/>
+        <path d="M744 0 880 77V100M1232 36 1097 112H1020M1232 302 1088 221V184L1000 135"/>
+        <path d="M974 148 1100 77V42L1194-11M640 41 688 68H782L880 123M720 335 852 261H903L951 234" stroke="#80caff"/>
+      </g>
+      <use href="#node" x="826" y="120"/><use href="#node" x="846" y="180"/>
+      <use href="#node" x="1100" y="42"/><use href="#node" x="1088" y="221"/>
+      <use href="#node" x="1168" y="199"/><use href="#node" x="782" y="68"/>
+      <use href="#node" x="852" y="261"/>
+    </g>
+    <g transform="translate(957 112)" stroke="url(#rim)" stroke-width="2">
+      <use href="#layer" y="87" fill="#0c2450"/>
+      <use href="#layer" y="77" fill="#124495"/>
+      <use href="#layer" y="48" fill="#0a336d"/>
+      <use href="#layer" y="38" fill="#2361c2"/>
+      <use href="#layer" y="10" fill="#10479a"/>
+      <use href="#layer" fill="url(#glass)" stroke="#aae4ff"/>
+      <g transform="matrix(1 .56 -1 .56 0 0)" fill="none" stroke="white" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-20-15-35 0-20 15M20-15 35 0 20 15M8-25-8 25"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="M57 71h39" stroke="#6bcaff" stroke-width="4" stroke-linecap="round"/>
+      <text x="114" y="78" fill="#90ccff" font-weight="700" font-size="21" letter-spacing="3.1">FULL-STACK SOFTWARE ENGINEER</text>
+      <text x="52" y="171" fill="#f7fbff" font-weight="700" font-size="71" letter-spacing="-3.2">Abdelwadoud Mabrouk</text>
+      <text x="58" y="242" fill="#ccdefa" font-size="30" font-weight="500">C# / .NET<tspan fill="#69b7ff">  ·  </tspan>Angular<tspan fill="#69b7ff">  ·  </tspan>Python</text>
+    </g>
+  </g>
+</svg>
